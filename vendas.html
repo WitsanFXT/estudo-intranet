@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Vendas</title>
+  </head>
+  <body>
+    <div class="layout-container">
+      <aside id="sidebar">
+        <h2>Menu</h2>
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="clientes.html">Clientes</a></li>
+          <li><a href="vendas.html">Vendas</a></li>
+          <li><a href="estoque.html">Estoque</a></li>
+          <li><a href="oficina.html">Oficina</a></li>
+          <li><a href="financeiro.html">Financeiro</a></li>
+          <li><a href="rh.html">Recursos Humanos</a></li>
+          <li><a href="suporte.html">Suporte</a></li>
+        </ul>
+      </aside>
+    </div>
+    <main class="main-content">
+      <header id="header">
+        <h1>Intranet Concessionaria</h1>
+      </header>
+      <button id="add-sale-button">+ Adicionar Venda</button>
+
+      <dialog id="meuModalVendas">
+        <h2>Cadastro de Vendas</h2>
+        <select id="cliente-select">
+          <option value="">Cliente</option>
+        </select>
+        <select id="moto-select">
+          <option value="">Moto</option>
+        </select>
+        <select id="tipo-venda">
+          <option value="">A vista</option>
+          <option value="">Financiamento</option>
+          <option value="">Consorcio</option>
+        </select>
+        <input type="number" id="valor-venda" placeholder="Valor" />
+        <button id="finalizar-venda">Finalizar Venda</button>
+        <button id="cancelarCliente">Cancelar</button>
+        <button id="fecharModal">Fechar</button>
+      </dialog>
+
+      <section id="show-vendas">
+        <div id="name-Client">
+          <h1>Nome</h1>
+          <p id="name-client">Nome do Cliente</p>
+        </div>
+        <div id="moto-client">
+          <h1>Moto</h1>
+          <p id="moto-Client">Honda CG 160</p>
+        </div>
+        <div id="valor-client">
+          <h1>Valor</h1>
+          <p id="value-Client">R$ 25.000,00</p>
+        </div>
+        <div id="data-client">
+          <h1>Data</h1>
+          <p id="date-Client">01/01/2023</p>
+        </div>
+      </section>
+      <script>
+        // Script para manipular o modal de vendas
+        const modal = document.getElementById('meuModalVendas');
+        const addSaleButton = document.getElementById('add-sale-button');
+        const finalizarVendaButton = document.getElementById('finalizar-venda');
+        const cancelarClienteButton = document.getElementById('cancelarCliente');
+        const fecharModalButton = document.getElementById('fecharModal');
+
+        addSaleButton.addEventListener('click', () => {
+          modal.showModal();
+        });
+
+        finalizarVendaButton.addEventListener('click', () => {
+          // Lógica para finalizar a venda
+          modal.close();
+        });
+
+        cancelarClienteButton.addEventListener('click', () => {
+          modal.close();
+        });
+
+        fecharModalButton.addEventListener('click', () => {
+          modal.close();
+        });
+      </script>
+  </body>
+</html>
