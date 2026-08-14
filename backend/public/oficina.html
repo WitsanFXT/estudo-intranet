@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Oficina</title>
+  </head>
+  <body>
+    <div class="layout-container">
+      <aside id="sidebar">
+        <h2>Menu</h2>
+        <ul>
+          <li><a href="/">Dashboard</a></li>
+          <li><a href="/clientes">Clientes</a></li>
+          <li><a href="/vendas">Vendas</a></li>
+          <li><a href="/estoque">Estoque</a></li>
+          <li><a href="/oficina">Oficina</a></li>
+          <li><a href="/financeiro">Financeiro</a></li>
+          <li><a href="/rh">RH</a></li>
+          <li><a href="/suporte">Suporte</a></li>
+        </ul>
+      </aside>
+    </div>
+    <main class="main-content">
+      <header id="header">
+        <h1>Intranet Concessionaria</h1>
+      </header>
+      <button id="add-sale-button">+ Nova OS</button>
+
+      <dialog id="meuModalOficina">
+        <h2>Cadastro de Motos</h2>
+        <input type="text" id="cliente-OS" placeholder="Cliente" />
+        <input type="text" id="modelo-os-input" placeholder="Modelo" />
+        <select id="OS-select">
+          <option value="">Em Revisão</option>
+          <option value="">Concluido</option>
+        </select>
+        <button id="finalizar-cadastro">Finalizar Cadastro</button>
+        <button id="fecharModal">Fechar</button>
+      </dialog>
+
+      <section id="show-OS">
+        <div id="Cliente-OS">
+          <h1>Cliente</h1>
+          <p id="modelo-estoque">Witsan Cunha</p>
+        </div>
+        <div id="modelo-OS">
+          <h1>Modelo</h1>
+          <p id="modelo-estoque">Factor</p>
+        </div>
+        <div id="status-OS">
+          <h1>Status</h1>
+          <select id="OS-select">
+            <option value="Em Revisão">Em Revisão</option>
+
+            <option value="Aguardando Peça">Aguardando Peça</option>
+
+            <option value="Concluída">Concluída</option>
+          </select>
+        </div>
+      </section>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/js/oficina.js"></script>
+  </body>
+</html>

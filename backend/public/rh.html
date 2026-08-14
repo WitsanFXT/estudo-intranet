@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>RH</title>
+  </head>
+  <body>
+    <div class="layout-container">
+      <aside id="sidebar">
+        <h2>Menu</h2>
+        <ul>
+          <li><a href="/">Dashboard</a></li>
+          <li><a href="/clientes">Clientes</a></li>
+          <li><a href="/vendas">Vendas</a></li>
+          <li><a href="/estoque">Estoque</a></li>
+          <li><a href="/oficina">Oficina</a></li>
+          <li><a href="/financeiro">Financeiro</a></li>
+          <li><a href="/rh">RH</a></li>
+          <li><a href="/suporte">Suporte</a></li>
+        </ul>
+      </aside>
+    </div>
+    <main class="main-content">
+      <header id="header">
+        <h1>Intranet Concessionaria</h1>
+      </header>
+      <button id="add-sale-button">+ Funcionario</button>
+
+      <dialog id="meuModalRH">
+        <h2>Cadastro de Funcionario</h2>
+        <input type="text" id="funcionario-cad" placeholder="Nome" />
+        <input type="text" id="funcao-cad" placeholder="Função" />
+        <input type="date" id="data-cad" placeholder="Data de admissão" />
+        <button id="finalizar-cadastro">Finalizar Cadastro</button>
+        <button id="fecharModal">Fechar</button>
+      </dialog>
+
+      <section id="show-rh">
+        <div id="funcionario-rh">
+          <h1>Funcionario</h1>
+          <p id="funcionario-RH">Witsan Cunha</p>
+        </div>
+        <div id="Cargo-RH">
+          <h1>Cargo/Função</h1>
+          <p id="cargo-RH">Factor</p>
+        </div>
+        <div id="date-rh">
+          <h1>Data de admissão</h1>
+          <p>15/11/1999</p>
+        </div>
+      </section>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/js/rh.js"></script>
+  </body>
+</html>

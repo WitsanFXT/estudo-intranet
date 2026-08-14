@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Vendas</title>
+  </head>
+  <body>
+    <div class="layout-container">
+      <aside id="sidebar">
+        <h2>Menu</h2>
+        <ul>
+          <li><a href="/">Dashboard</a></li>
+          <li><a href="/clientes">Clientes</a></li>
+          <li><a href="/vendas">Vendas</a></li>
+          <li><a href="/estoque">Estoque</a></li>
+          <li><a href="/oficina">Oficina</a></li>
+          <li><a href="/financeiro">Financeiro</a></li>
+          <li><a href="/rh">RH</a></li>
+          <li><a href="/suporte">Suporte</a></li>
+        </ul>
+      </aside>
+    </div>
+    <main class="main-content">
+      <header id="header">
+        <h1>Intranet Concessionaria</h1>
+      </header>
+      <button id="add-sale-button">+ Adicionar Venda</button>
+
+      <dialog id="meuModalVendas">
+        <h2>Cadastro de Vendas</h2>
+        <select id="cliente-select">
+          <option value="">Cliente</option>
+        </select>
+        <select id="moto-select">
+        <option value="">Selecione uma Moto</option>
+        </select>
+        <select id="tipo-venda">
+          <option value="">A vista</option>
+          <option value="">Financiamento</option>
+          <option value="">Consorcio</option>
+        </select>
+        <input type="number" id="valor-venda" placeholder="Valor" />
+        <button id="finalizar-venda">Finalizar Venda</button>
+        <button id="cancelarCliente">Cancelar</button>
+        <button id="fecharModal">Fechar</button>
+      </dialog>
+
+      <section id="show-vendas">
+        <div id="name-Client">
+          <h1>Nome</h1>
+          <p id="name-client">Nome do Cliente</p>
+        </div>
+        <div id="moto-client">
+          <h1>Moto</h1>
+          <p id="moto-Client">Honda CG 160</p>
+        </div>
+        <div id="valor-client">
+          <h1>Valor</h1>
+          <p id="value-Client">R$ 25.000,00</p>
+        </div>
+        <div id="data-client">
+          <h1>Data</h1>
+          <p id="date-Client">01/01/2023</p>
+        </div>
+      </section>
+     <script src="/js/api.js"></script>
+     <script src="/js/vendas.js"></script>
+  </body>
+</html>

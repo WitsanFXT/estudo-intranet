@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Intranet Concessionaria</title>
+  </head>
+  <body>
+    <div class="layout-container">
+      <aside id="sidebar">
+        <h2>Menu</h2>
+        <ul>
+          <li><a href="/">Dashboard</a></li>
+          <li><a href="/clientes">Clientes</a></li>
+          <li><a href="/vendas">Vendas</a></li>
+          <li><a href="/estoque">Estoque</a></li>
+          <li><a href="/oficina">Oficina</a></li>
+          <li><a href="/financeiro">Financeiro</a></li>
+          <li><a href="/rh">RH</a></li>
+          <li><a href="/suporte">Suporte</a></li>
+        </ul>
+      </aside>
+    </div>
+    <main class="main-content">
+      <header id="header">
+        <h1>Intranet Concessionaria</h1>
+      </header>
+      <section id="boasVindas">
+        <p>Bem-vindo à Intranet da Concessionaria!</p>
+      </section>
+      <section id="metricas">
+        <div class="card" id="vendas">
+          <h2>Vendas</h2>
+          <p>0</p>
+        </div>
+        <div class="card" id="clientes">
+          <h2>Clientes</h2>
+          <p>0</p>
+        </div>
+        <div class="card" id="metas">
+          <h2>Metas</h2>
+          <p>0%</p>
+        </div>
+      </section>
+      <section id="avisos">
+        <div id="title-avisos">
+          <h2>Avisos</h2>
+        </div>
+        <div id="content-avisos">
+          <p>Não há avisos no momento.</p>
+        </div>
+      </section>
+      <section id="ultima-vendas">
+        <div id="title-ultima-vendas">
+          <h2>Últimas Vendas</h2>
+        </div>
+        <div id="content-ultima-vendas">
+          <table>
+            <tr>
+              <th>Cliente</th>
+              <th>Moto</th>
+              <th>Data</th>
+            </tr>
+          </table>
+        </div>
+      </section>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/js/dashboard.js"></script>
+  </body>
+</html>

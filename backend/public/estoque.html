@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Estoque</title>
+  </head>
+  <body>
+    <div class="layout-container">
+      <aside id="sidebar">
+        <h2>Menu</h2>
+        <ul>
+          <li><a href="/">Dashboard</a></li>
+          <li><a href="/clientes">Clientes</a></li>
+          <li><a href="/vendas">Vendas</a></li>
+          <li><a href="/estoque">Estoque</a></li>
+          <li><a href="/oficina">Oficina</a></li>
+          <li><a href="/financeiro">Financeiro</a></li>
+          <li><a href="/rh">RH</a></li>
+          <li><a href="/suporte">Suporte</a></li>
+        </ul>
+      </aside>
+    </div>
+    <main class="main-content">
+      <header id="header">
+        <h1>Intranet Concessionaria</h1>
+      </header>
+      <button id="add-sale-button">+ Nova Moto</button>
+
+      <dialog id="meuModalEstoque">
+        <h2>Cadastro de Motos</h2>
+        <input type="text" id="modelo-estoque" placeholder="Modelo" />
+        <input type="text" id="cor-estoque" placeholder="Cor" />
+        <input type="number" id="ano-estoque" placeholder="Ano" />
+        <select id="status-select">
+          <option value="Disponível">Disponível</option>
+          <option value="Vendido">Vendido</option>
+        </select>
+        <input type="number" id="valor-venda" placeholder="Valor Sugerido" />
+        <button id="finalizar-cadastro">Finalizar Cadastro</button>
+        <button id="fecharModal">Fechar</button>
+      </dialog>
+
+      <section id="show-estoque">
+        <div id="modelo-Estoque">
+          <h1>Modelo</h1>
+          <p id="modelo-estoque">Factor</p>
+        </div>
+        <div id="cor-modelo-Estoque">
+          <h1>Cor</h1>
+          <p id="cor-estoque">Vermelho</p>
+        </div>
+        <div id="ano-Modelo-Estoque">
+          <h1>Ano</h1>
+          <p id="ano-estoque">2026</p>
+        </div>
+        <div id="status-Modelo-Estoque">
+          <h1>Status</h1>
+          <p id="status-estoque">Disponível</p>
+        </div>
+      </section>
+    </main>
+    <script src="/js/api.js"></script>
+    <script src="/js/estoque.js"></script>
+  </body>
+</html>
